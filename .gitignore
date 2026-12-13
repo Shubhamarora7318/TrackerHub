@@ -1,6 +1,7 @@
 .venv/
 node_modules/
 public/
+.firebase/
 __pycache__/
 *.pyc
 .env
